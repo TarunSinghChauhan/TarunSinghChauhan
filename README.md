@@ -18,7 +18,7 @@
 
 ## ⚡ About
 
-I build AI systems that go beyond API calls — evaluation frameworks, multi-agent pipelines, and RAG infrastructure that hold up under real testing, not just demos.
+I build AI systems that go beyond API calls: evaluation frameworks, multi-agent pipelines, RAG infrastructure and full-stack GenAI apps, built to hold up under real testing, not just demos.
 
 ```yaml
 role:         AI Engineer
