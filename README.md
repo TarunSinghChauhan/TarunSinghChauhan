@@ -126,6 +126,15 @@ Paste Python or JavaScript code and hear a step-by-step explanation in **English
 
 <br/>
 
+## 🌍 Open Source
+
+**[roboflow/trackers](https://github.com/roboflow/trackers)** · Contributor
+
+- ✅ [**3 merged PRs**](https://github.com/roboflow/trackers/pulls?q=is%3Apr+author%3ATarunSinghChauhan+is%3Amerged): docstrings with runnable doctests and unit tests for CLI helpers
+- 🔄 [**#685**](https://github.com/roboflow/trackers/pull/685) (in review): rejects NaN/inf box coordinates before they reach the SAM predictor
+
+<br/>
+
 ## 💼 Experience
 
 <details>
