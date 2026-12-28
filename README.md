@@ -24,7 +24,7 @@ I build AI systems that go beyond API calls: evaluation frameworks, multi-agent 
 role:         AI Engineer
 focus:        [LLM Evaluation, RAG Systems, Multi-Agent Orchestration]
 education:    B.Tech, Artificial Intelligence & Data Science — Arya College of Engineering, Jaipur (2026)
-status:       open_to_work — India / Remote / Global Sponsored
+status:       open_to_work — India / Remote / Abroad (visa sponsorship)
 ```
 
 <br/>
